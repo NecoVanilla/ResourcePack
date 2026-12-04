@@ -1,0 +1,19 @@
+{
+  "nuke.blast": {
+    "sounds": [
+      {
+        "name": "neonuke:nuke/blast",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.neonuke.blast"
+  },
+  "geiger.click": {
+    "sounds": [
+      "neonuke:geiger/click1",
+      "neonuke:geiger/click2",
+      "neonuke:geiger/click3"
+    ],
+    "subtitle": "subtitles.neonuke.geiger"
+  }
+}

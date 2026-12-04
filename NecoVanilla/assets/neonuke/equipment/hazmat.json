@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "neonuke:hazmat"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "neonuke:hazmat"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "neonuke:hazmat"
+      }
+    ]
+  }
+}
